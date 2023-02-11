@@ -1,5 +1,5 @@
-# Welcome to the Banking-System-Web wiki!
-> The content of this app is Banking management.
+# Welcome to the Banking-System-Web App!
+> The content of this app is Bank management.
 
 > This project divides into:
 
@@ -9,6 +9,8 @@ Contains functions like display all accounts info ,display all employees info, d
 2. Processes: 
 Contains functions like add new client, open new business or current account, dispose money ,transfer money etc.
 
-*attached with DB back up.
+#### The applying idea of this project is develop all of functions without any codes just do it using queries in Stored Procedure on database.
+
+*attached with DB full back up.
 
 > Have a great and wonderful and delicious experience *^-^.
